@@ -30,4 +30,4 @@ and the file sample-image.jpg-thumb.png will have been created in the current di
 
 ## Going over the example code
 
-An exact walkthrough of the example code can be found in the [ExampleCodeRundown]
+An exact walkthrough of the example code can be found in the [Example Code Rundown](Example-Code-Rundown)
