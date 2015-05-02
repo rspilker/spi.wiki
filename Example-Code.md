@@ -6,7 +6,7 @@ This project also contains an example of the usage of a Service Provider Interfa
 
 ## Installing the example code
 
-"Install Example" explains how to get the example code on your machine.
+[Install Example](Install-Example) explains how to get the example code on your machine.
 
 ## Using the example code
 
