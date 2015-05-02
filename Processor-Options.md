@@ -1,4 +1,4 @@
-#summary Description of all the annotation processor options supported.
+*Description of all the annotation processor options supported.*
 
 # Introduction
 These are the annotation processor options supported by the `@ProviderFor` annotation processor. They are not recommended for normal use but are mainly intended for debugging purposes. They can be accessed by passing the `-A{option}[={value}]` option in the javac command call.
